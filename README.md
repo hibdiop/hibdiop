@@ -1,6 +1,6 @@
 # B Diop
 
-TPM | AI Safety, Governance & Model Risk Management bridging regulated financial services, TechBio, and life sciences. Specializing in AI risk assessments, model governance, data quality/lineage (GDPR/HIPAA), monitoring controls, and regulatory compliance. Expertise applying frameworks including NIST AI RMF, EU AI Act, FDA GMLP, GxP, ISO/IEC 42001, and established financial model risk management (SR 11-7) to secure, audit, and validate machine learning pipelines from research to clinical deployment.
+AI Safety, Governance & Model Risk Management bridging regulated financial services, TechBio, and life sciences. Specializing in AI risk assessments, model governance, data quality/lineage (GDPR/HIPAA), monitoring controls, and regulatory compliance. Expertise applying frameworks including NIST AI RMF, EU AI Act, FDA GMLP, GxP, ISO/IEC 42001, and established financial model risk management (SR 11-7) to secure, audit, and validate machine learning pipelines from research to clinical deployment.
 
 ---
 
